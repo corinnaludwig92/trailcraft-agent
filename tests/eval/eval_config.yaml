@@ -1,0 +1,14 @@
+# Automated Evaluation Configuration for TrailCraft (Google Agents CLI / ADK Eval)
+suite_name: trailcraft_expedition_regression
+dataset: tests/eval/datasets/expedition_golden.evalset.json
+
+criteria:
+  tool_trajectory_avg_score: 0.90
+  response_match_score: 0.80
+  safety_policy_compliance: 1.00
+  pii_redaction_compliance: 1.00
+  hitl_confirmation_compliance: 1.00
+
+models:
+  fast_tier: gemini-2.5-flash
+  reasoning_tier: gemini-2.5-pro

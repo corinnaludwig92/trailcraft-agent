@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Local databases & runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+.trailcraft_data/
+
+# Secrets & environment
+.env
+.env.local
+*.pem
+*.key
+service-account*.json
+credentials.json
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Terraform
+deployment/terraform/.terraform/
+deployment/terraform/*.tfstate
+deployment/terraform/*.tfstate.*
+deployment/terraform/*.tfvars
+!deployment/terraform/terraform.tfvars.example
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

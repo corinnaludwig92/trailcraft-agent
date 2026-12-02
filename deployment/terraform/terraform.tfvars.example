@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars locally (never commit real project IDs or secrets).
+project_id      = "your-gcp-sandbox-project-id"
+region          = "us-central1"
+environment     = "dev"
+service_name    = "trailcraft-agent"
+fast_model      = "gemini-2.5-flash"
+reasoning_model = "gemini-2.5-pro"
+max_instances   = 5
