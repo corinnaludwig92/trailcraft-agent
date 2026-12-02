@@ -210,6 +210,9 @@ def build_runner() -> Any:
 
 
 # Standard ADK entrypoints discovered by `adk web app` and `google-agents-cli`
+app: Any
+root_agent: Any
+memory_consolidator: AsyncMemoryConsolidator | None
 try:  # pragma: no cover - allows unit tests to import module even without google-adk installed
     app, root_agent, memory_consolidator = create_trailcraft_app()
 except ImportError:
