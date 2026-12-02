@@ -13,7 +13,7 @@ import json
 import math
 import re
 import sqlite3
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -93,7 +93,7 @@ class ExpeditionVectorStore:
         ):
             clean_content = self._redactor.redact_text(content).strip()
             embedding = _compute_embedding(clean_content)
-            created_at = datetime.now(timezone.utc).isoformat()
+            created_at = datetime.now(UTC).isoformat()
             with self._connect() as conn:
                 cursor = conn.execute(
                     """

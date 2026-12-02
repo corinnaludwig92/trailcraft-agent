@@ -6,8 +6,9 @@ parallel reconnaissance sub-agents, tool execution, and async memory consolidati
 
 from __future__ import annotations
 
+from collections.abc import Iterator
 from contextlib import contextmanager
-from typing import Any, Iterator
+from typing import Any
 
 from app.config import get_settings
 from app.observability.pii_redactor import PIIRedactor
